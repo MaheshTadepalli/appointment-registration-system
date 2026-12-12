@@ -60,7 +60,15 @@ The JSON file is the data store as required by the assessment. On a host with an
 
 ## Screenshots
 
-See `screenshots/doctor-desk.png` and `screenshots/waiting-room.png` after running the app locally.
+The screenshots below show the deployed interfaces with a synthetic demo appointment.
+
+### Registration / doctor interface
+
+![Appointment desk](screenshots/doctor-desk.png)
+
+### Waiting room display
+
+![Waiting room](screenshots/waiting-room.png)
 
 ## License
 
