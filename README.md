@@ -60,16 +60,27 @@ The JSON file is the data store as required by the assessment. On a host with an
 
 ## Screenshots
 
-The screenshots below show the deployed interfaces with a synthetic demo appointment.
+These screenshots show the synthetic demo workflow on the deployed app.
 
-### Registration / doctor interface
+### Appointment desk with a called appointment
 
-![Appointment desk](screenshots/doctor-desk.png)
+![Appointment called](screenshots/appointment-called.png)
 
 ### Waiting room display
 
 ![Waiting room](screenshots/waiting-room.png)
 
+### Registration success
+
+![Registration success](screenshots/registration-success.png)
+
+### Completed appointment
+
+![Completed appointment](screenshots/appointment-completed.png)
+
+### Empty registration desk
+
+![Empty desk](screenshots/empty-desk.png)
 ## License
 
 This assessment implementation is provided under the MIT License. The referenced Mazer template and KeshavSoft projects are separate upstream works with their own licenses; this application does not bundle their source code.
