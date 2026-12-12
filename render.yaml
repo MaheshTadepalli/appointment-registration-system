@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: carepoint-appointment-system
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/appointments
+    autoDeploy: true
